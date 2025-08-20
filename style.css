@@ -42,3 +42,17 @@ button {
 button:hover {
   background: #45a049;
 }
+
+.search {
+  margin-top: 20px;
+}
+
+.search a {
+  font-size: 1.1em;
+  color: #0073e6;
+  text-decoration: none;
+}
+
+.search a:hover {
+  text-decoration: underline;
+}
